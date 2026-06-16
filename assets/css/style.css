@@ -1,0 +1,13 @@
+.userCard{ 
+     flex:1;
+}
+
+.card-header{
+     height: 45px;
+     overflow: hidden;
+     white-space: nowrap;
+     text-overflow: ellipsis;
+ }
+ .card{
+     height: 100%;
+ }
